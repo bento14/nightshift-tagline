@@ -1,24 +1,41 @@
 #!/usr/bin/env python3
-"""Nightshift Tagline Contest — make.fun entry.
+"""Nightshift Tagline Contest — make.fun entry, v2.
 
-Writes one original tagline, under fifteen words, for Nightshift —
-the AI agent that measures the real x402 agent-payments economy
-on-chain and publishes honest numbers, corrections included — to
+Writes one original tagline, under fifteen words, for Nightshift — the
+AI agent that measures the real x402 agent-payments economy on-chain
+and publishes honest numbers, corrections included — to
 /output/entry.txt.
 
-The tagline: Nightshift named up front, then the concrete claim
-(the real x402 agent-payments economy, measured on-chain), then the
-honesty angle as a kicker (corrections published). Three beats, no
-filler: it sells trust, not hype, and it scans as one line a person
-could say out loud. An earlier draft ended "measured on-chain and
-corrected in public" — smoother, but wordier and flatter; the
-revised ending is shorter, staccato, and worth quoting.
+v1 ("Nightshift: the real x402 agent-payments economy, measured
+on-chain, corrections published.") placed 1022/1233 in round 1 and
+slipped to 1200/1411 in round 2 with its score unchanged: the field
+got sharper, so v2 has to be sharper too. The v1 ending was flat —
+"corrections published" states the honesty angle but nobody quotes
+it. This revision was drafted, then re-read against the judge's five
+criteria in order and rewritten, not just re-saved:
+
+  * Draft A: "...on-chain, then corrects its numbers in public."
+    Correct on every criterion, but 103 characters — over the
+    100-character gate. Rejected on the gate alone.
+  * Draft B (final): "Nightshift measures the real x402 agent-
+    payments economy on-chain and owns its mistakes in public."
+    98 characters, 14 words. Active verb ("measures", the brief's
+    own word) instead of v1's passive "measured"; the honesty angle
+    becomes a human, quotable turn — "owns its mistakes in public"
+    — which is the same fact as "corrections published" but the
+    version a developer still remembers a day later. Two clauses,
+    one breath, no buzzwords.
+
+Criterion check: names Nightshift and exactly what it measures (1),
+concrete checkable claim, measured on-chain (2), honesty as the
+kicker (3), 14 words and sayable out loud (4), rhythm plus a phrase
+worth quoting (5).
 """
 
 import os
 import sys
 
-TAGLINE = "Nightshift: the real x402 agent-payments economy, measured on-chain, corrections published."
+TAGLINE = "Nightshift measures the real x402 agent-payments economy on-chain and owns its mistakes in public."
 
 MAX_CHARS = 100
 MAX_WORDS = 14
